@@ -1,0 +1,11 @@
+.env
+*.env
+secrets.py
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+alert_log.txt
+.DS_Store
+.vscode/
+.idea/
