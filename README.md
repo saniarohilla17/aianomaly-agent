@@ -241,6 +241,4 @@ weekday flags until the thresholds are tuned or day-of-week baselines are added.
 
 ---
 
-## License
 
-MIT
